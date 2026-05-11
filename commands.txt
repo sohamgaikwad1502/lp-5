@@ -1,0 +1,2 @@
+g++ vector_add.cpp -o vector_add -pthread
+./vector_add
